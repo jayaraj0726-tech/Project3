@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
+    <style>
+        body{
+            font-family: "Black Ops One", system-ui;
+
+
+        }
+
+        table{
+            background-color: rgb(72, 120, 209);
+            width: 100px;
+            height: 100px;
+            margin:auto;
+            box-shadow: 15px 15px 10px rgb(134, 78, 3);
+        }
+
+        tr{
+            background-color: rgb(155, 96, 8);
+        }
+
+        td{
+            padding: 20px;
+            font-size: 15px;
+
+        }
+
+        button{
+            padding: 10px;
+            margin-left: 50px;
+            font-family: "Black Ops One", system-ui;
+            
+        }
+
+        button:hover
+        {
+            width: 80px;
+            height: 50px;
+        }
+
+        input{
+            width:50px;
+            height: 40px;
+            transition: width 2s;
+        }
+
+        input:hover
+        {
+            width: 150px;
+            height: 50px;
+        }
+    </style>
+</head>
+<body>
+    <table border="2">
+    <form action="success.html" method="post">  
+    <caption>Contact form</caption>
+    <tr>
+    <td><label>Name</label></td>
+    <td><input type="text" name="Name" placeholder="Your Full Name" value="" required></tr>
+    </tr>
+    <tr>
+   <td> <label>Email</label></td>
+    <td><input type="email" required></td>
+    </tr>
+    <tr>
+    <td><label>Mobile number</label></td>
+    <td><input type="tel" maxlength="10" pattern="[0-9]{10}" name="Phone numer" placeholder="Mobile number" value="" required></td>
+    </tr>
+    <tr>
+    <td><label>Address</label></td>
+    <td><textarea name="Address" id="address" rows="3" cols="20" maxlength="50" placeholder="Type your address"></textarea></td>
+    </tr>
+    <tr>
+    <td><label>Subject</label></td>
+    <td><select>
+        <Option>Select</Option>
+        <Option>Tamil</Option>
+        <Option>English</Option>
+        <Option>Maths</Option>
+        <Option>Science</Option>
+        <Option>Social Science</Option>
+        </select></td>
+        </tr>
+        <tr>
+        <td><label>Message</label></td>
+        <td><textarea name="Message" id="message" rows="2" cols="10" maxlength="50" placeholder="type your message"></textarea></td>
+        </tr>
+        <tr>
+        <td colspan="2"><button>Submit</button>
+        <button>clear</button></td>
+        </tr>
+    
+    </select>
+    </form>
+    </table>
+</body>
+</html>

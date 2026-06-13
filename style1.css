@@ -1,0 +1,37 @@
+header{
+    font-family: "Russo One", sans-serif;
+    
+}
+.heading
+{  
+  background:linear-gradient(90deg , #8B5CF6, #EC4899);
+ -webkit-background-clip: text;
+ -webkit-text-fill-color:transparent;
+  background-clip: text;
+  display: flex;
+  align-items:center;
+  justify-content: center;
+            
+}
+nav:hover{
+width: 50px;
+height:50px;
+}
+
+div
+{
+    animation: myname 2s infinite;
+    border-radius: 10px;
+
+}
+@keyframes myname{
+    from{
+        background-color: #200364;
+    }
+    to{
+        background-color: #045730;
+    }
+    
+}
+
+
